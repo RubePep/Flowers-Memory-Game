@@ -1,12 +1,12 @@
 var images = [
-    "Images/IMG20260902130454.jpg",
-    "Images/IMG20260902130503.jpg",
-    "Images/IMG20260902130518.jpg",
-    "Images/IMG20260902134720.jpg",
-    "Images/IMG20260902134730.jpg",
-    "Images/IMG20260902134851.jpg",
-    "Images/IMG20260902134930.jpg",
-    "Images/IMG20260902135250.jpg",
+    "IMG20260902130454.jpg",
+    "IMG20260902130503.jpg",
+    "IMG20260902130518.jpg",
+    "IMG20260902134720.jpg",
+    "IMG20260902134730.jpg",
+    "IMG20260902134851.jpg",
+    "IMG20260902134930.jpg",
+    "IMG20260902135250.jpg",
 ];
 
 var firstCard = null;
